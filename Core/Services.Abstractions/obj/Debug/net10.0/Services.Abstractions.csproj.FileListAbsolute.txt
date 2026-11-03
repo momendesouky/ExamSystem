@@ -1,0 +1,15 @@
+C:\Users\momen\source\repos\ExamSystem\Core\Services.Abstractions\bin\Debug\net10.0\Services.Abstractions.deps.json
+C:\Users\momen\source\repos\ExamSystem\Core\Services.Abstractions\bin\Debug\net10.0\Services.Abstractions.dll
+C:\Users\momen\source\repos\ExamSystem\Core\Services.Abstractions\bin\Debug\net10.0\Services.Abstractions.pdb
+C:\Users\momen\source\repos\ExamSystem\Core\Services.Abstractions\bin\Debug\net10.0\Shared.dll
+C:\Users\momen\source\repos\ExamSystem\Core\Services.Abstractions\bin\Debug\net10.0\Shared.pdb
+C:\Users\momen\source\repos\ExamSystem\Core\Services.Abstractions\obj\Debug\net10.0\Services.Abstractions.csproj.AssemblyReference.cache
+C:\Users\momen\source\repos\ExamSystem\Core\Services.Abstractions\obj\Debug\net10.0\Services.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\momen\source\repos\ExamSystem\Core\Services.Abstractions\obj\Debug\net10.0\Services.Abstractions.AssemblyInfoInputs.cache
+C:\Users\momen\source\repos\ExamSystem\Core\Services.Abstractions\obj\Debug\net10.0\Services.Abstractions.AssemblyInfo.cs
+C:\Users\momen\source\repos\ExamSystem\Core\Services.Abstractions\obj\Debug\net10.0\Services.Abstractions.csproj.CoreCompileInputs.cache
+C:\Users\momen\source\repos\ExamSystem\Core\Services.Abstractions\obj\Debug\net10.0\Services.E74F1EB6.Up2Date
+C:\Users\momen\source\repos\ExamSystem\Core\Services.Abstractions\obj\Debug\net10.0\Services.Abstractions.dll
+C:\Users\momen\source\repos\ExamSystem\Core\Services.Abstractions\obj\Debug\net10.0\refint\Services.Abstractions.dll
+C:\Users\momen\source\repos\ExamSystem\Core\Services.Abstractions\obj\Debug\net10.0\Services.Abstractions.pdb
+C:\Users\momen\source\repos\ExamSystem\Core\Services.Abstractions\obj\Debug\net10.0\ref\Services.Abstractions.dll

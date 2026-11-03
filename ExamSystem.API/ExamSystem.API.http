@@ -1,0 +1,13 @@
+@ExamSystem.API_HostAddress = http://localhost:5030
+
+# login as the seeded instructor first, then reuse the returned token
+POST {{ExamSystem.API_HostAddress}}/api/auth/login
+Accept: application/json
+Content-Type: application/json
+
+{
+  "email": "instructor1@exam.com",
+  "password": "Inst@1234"
+}
+
+###

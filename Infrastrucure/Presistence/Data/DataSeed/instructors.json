@@ -1,0 +1,18 @@
+[
+  {
+    "UserName": "instructor1",
+    "Email": "instructor1@exam.com",
+    "DisplayName": "Mr. Ahmed Kamal",
+    "Password": "Inst@1234",
+    "Role": "Instructor",
+    "SubjectIds": [1, 2, 3]
+  },
+  {
+    "UserName": "instructor2",
+    "Email": "instructor2@exam.com",
+    "DisplayName": "Dr. Mona Refaat",
+    "Password": "Inst@1234",
+    "Role": "Instructor",
+    "SubjectIds": [4]
+  }
+]

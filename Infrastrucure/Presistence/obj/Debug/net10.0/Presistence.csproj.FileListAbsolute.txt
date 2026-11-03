@@ -1,0 +1,15 @@
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presistence\obj\Debug\net10.0\Presistence.csproj.AssemblyReference.cache
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presistence\obj\Debug\net10.0\Presistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presistence\obj\Debug\net10.0\Presistence.AssemblyInfoInputs.cache
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presistence\obj\Debug\net10.0\Presistence.AssemblyInfo.cs
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presistence\obj\Debug\net10.0\Presistence.csproj.CoreCompileInputs.cache
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presistence\bin\Debug\net10.0\Presistence.deps.json
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presistence\bin\Debug\net10.0\Presistence.dll
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presistence\bin\Debug\net10.0\Presistence.pdb
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presistence\bin\Debug\net10.0\Domain.dll
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presistence\bin\Debug\net10.0\Domain.pdb
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presistence\obj\Debug\net10.0\Presiste.28707F9F.Up2Date
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presistence\obj\Debug\net10.0\Presistence.dll
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presistence\obj\Debug\net10.0\refint\Presistence.dll
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presistence\obj\Debug\net10.0\Presistence.pdb
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presistence\obj\Debug\net10.0\ref\Presistence.dll

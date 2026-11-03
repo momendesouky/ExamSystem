@@ -1,0 +1,17 @@
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presentation\obj\Debug\net10.0\Presentation.csproj.AssemblyReference.cache
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presentation\obj\Debug\net10.0\Presentation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presentation\obj\Debug\net10.0\Presentation.AssemblyInfoInputs.cache
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presentation\obj\Debug\net10.0\Presentation.AssemblyInfo.cs
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presentation\obj\Debug\net10.0\Presentation.csproj.CoreCompileInputs.cache
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presentation\bin\Debug\net10.0\Presentation.deps.json
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presentation\bin\Debug\net10.0\Presentation.dll
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presentation\bin\Debug\net10.0\Presentation.pdb
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presentation\bin\Debug\net10.0\Services.Abstractions.dll
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presentation\bin\Debug\net10.0\Shared.dll
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presentation\bin\Debug\net10.0\Services.Abstractions.pdb
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presentation\bin\Debug\net10.0\Shared.pdb
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presentation\obj\Debug\net10.0\Presenta.BC777DBE.Up2Date
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presentation\obj\Debug\net10.0\Presentation.dll
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presentation\obj\Debug\net10.0\refint\Presentation.dll
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presentation\obj\Debug\net10.0\Presentation.pdb
+C:\Users\momen\source\repos\ExamSystem\Infrastrucure\Presentation\obj\Debug\net10.0\ref\Presentation.dll

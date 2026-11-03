@@ -1,0 +1,29 @@
+[
+  {
+    "Title": "Programming Fundamentals Quiz",
+    "SubjectId": 3,
+    "InstructorUserName": "instructor1",
+    "DurationMinutes": 40,
+    "PassingScore": 60,
+    "QuestionIds": [31, 32, 33, 34, 35, 39, 40, 43, 44, 45],
+    "IsPublished": true
+  },
+  {
+    "Title": "Physics Midterm",
+    "SubjectId": 2,
+    "InstructorUserName": "instructor1",
+    "DurationMinutes": 45,
+    "PassingScore": 50,
+    "QuestionIds": [16, 17, 18, 19, 24, 25, 29, 30],
+    "IsPublished": true
+  },
+  {
+    "Title": "General Knowledge Challenge",
+    "SubjectId": 4,
+    "InstructorUserName": "instructor2",
+    "DurationMinutes": 20,
+    "PassingScore": 70,
+    "QuestionIds": [46, 47, 48, 54, 55, 59, 60],
+    "IsPublished": true
+  }
+]

@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="Core/Domain/Domain.csproj" />
+    <Project Path="Core/Services.Abstractions/Services.Abstractions.csproj" />
+    <Project Path="Core/Services/Services.csproj" />
+  </Folder>
+  <Folder Name="/Infrastrucure/">
+    <Project Path="Infrastrucure/Presentation/Presentation.csproj" />
+    <Project Path="Infrastrucure/Presistence/Presistence.csproj" />
+  </Folder>
+  <Project Path="ExamSystem.API/ExamSystem.API.csproj" />
+  <Project Path="Shared/Shared.csproj" />
+</Solution>

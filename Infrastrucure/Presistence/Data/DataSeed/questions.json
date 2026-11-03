@@ -1,0 +1,377 @@
+[
+  {
+    "Text": "What is the value of 7 x 8?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 1,
+    "Choices": [
+      { "Text": "54", "IsCorrect": false },
+      { "Text": "56", "IsCorrect": true },
+      { "Text": "64", "IsCorrect": false },
+      { "Text": "48", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "What is the derivative of x^2?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 1,
+    "Choices": [
+      { "Text": "x", "IsCorrect": false },
+      { "Text": "2x", "IsCorrect": true },
+      { "Text": "x^2", "IsCorrect": false },
+      { "Text": "2", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "What is the integral of 1/x dx for x > 0?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 1,
+    "Choices": [
+      { "Text": "x + C", "IsCorrect": false },
+      { "Text": "ln(x) + C", "IsCorrect": true },
+      { "Text": "1/x^2 + C", "IsCorrect": false },
+      { "Text": "e^x + C", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "What is sin(30 degrees)?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 1,
+    "Choices": [
+      { "Text": "1", "IsCorrect": false },
+      { "Text": "0.5", "IsCorrect": true },
+      { "Text": "1/3", "IsCorrect": false },
+      { "Text": "0", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "log base 2 of 8 equals:",
+    "Type": "MCQ", "Points": 2, "SubjectId": 1,
+    "Choices": [
+      { "Text": "2", "IsCorrect": false },
+      { "Text": "3", "IsCorrect": true },
+      { "Text": "4", "IsCorrect": false },
+      { "Text": "8", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Which of these numbers is prime?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 1,
+    "Choices": [
+      { "Text": "51", "IsCorrect": false },
+      { "Text": "61", "IsCorrect": true },
+      { "Text": "63", "IsCorrect": false },
+      { "Text": "87", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "What is the area of a circle with radius r?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 1,
+    "Choices": [
+      { "Text": "2 * pi * r", "IsCorrect": false },
+      { "Text": "pi * r^2", "IsCorrect": true },
+      { "Text": "pi * r", "IsCorrect": false },
+      { "Text": "r^2 / pi", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "If 2x = 10, what is x?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 1,
+    "Choices": [
+      { "Text": "2", "IsCorrect": false },
+      { "Text": "5", "IsCorrect": true },
+      { "Text": "8", "IsCorrect": false },
+      { "Text": "20", "IsCorrect": false }
+    ]
+  },
+  { "Text": "Every real number is a rational number.", "Type": "TrueFalse", "Points": 1, "SubjectId": 1, "Choices": [ { "Text": "True", "IsCorrect": false }, { "Text": "False", "IsCorrect": true } ] },
+  { "Text": "The imaginary unit i satisfies i^2 = -1.", "Type": "TrueFalse", "Points": 1, "SubjectId": 1, "Choices": [ { "Text": "True", "IsCorrect": true }, { "Text": "False", "IsCorrect": false } ] },
+  { "Text": "The interior angles of any triangle add up to 180 degrees.", "Type": "TrueFalse", "Points": 1, "SubjectId": 1, "Choices": [ { "Text": "True", "IsCorrect": true }, { "Text": "False", "IsCorrect": false } ] },
+  { "Text": "The limit of sin(x)/x as x approaches 0 is 1.", "Type": "TrueFalse", "Points": 1, "SubjectId": 1, "Choices": [ { "Text": "True", "IsCorrect": true }, { "Text": "False", "IsCorrect": false } ] },
+  { "Text": "Zero factorial (0!) equals zero.", "Type": "TrueFalse", "Points": 1, "SubjectId": 1, "Choices": [ { "Text": "True", "IsCorrect": false }, { "Text": "False", "IsCorrect": true } ] },
+  {
+    "Text": "State the Pythagorean theorem and give one example of a right triangle that satisfies it.",
+    "Type": "Essay", "Points": 5, "SubjectId": 1, "Choices": []
+  },
+  {
+    "Text": "Explain what a limit means in calculus and why it is useful.",
+    "Type": "Essay", "Points": 5, "SubjectId": 1, "Choices": []
+  },
+
+  {
+    "Text": "What is the SI unit of force?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 2,
+    "Choices": [
+      { "Text": "Joule", "IsCorrect": false },
+      { "Text": "Newton", "IsCorrect": true },
+      { "Text": "Watt", "IsCorrect": false },
+      { "Text": "Pascal", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "The acceleration of free fall on Earth is approximately:",
+    "Type": "MCQ", "Points": 2, "SubjectId": 2,
+    "Choices": [
+      { "Text": "3.8 m/s^2", "IsCorrect": false },
+      { "Text": "9.8 m/s^2", "IsCorrect": true },
+      { "Text": "19.6 m/s^2", "IsCorrect": false },
+      { "Text": "1.6 m/s^2", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "The speed of light in vacuum is approximately:",
+    "Type": "MCQ", "Points": 2, "SubjectId": 2,
+    "Choices": [
+      { "Text": "300 km/s", "IsCorrect": false },
+      { "Text": "300,000 km/s", "IsCorrect": true },
+      { "Text": "300,000 m/s", "IsCorrect": false },
+      { "Text": "3 km/s", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Which quantity is measured in Ohms?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 2,
+    "Choices": [
+      { "Text": "Current", "IsCorrect": false },
+      { "Text": "Resistance", "IsCorrect": true },
+      { "Text": "Power", "IsCorrect": false },
+      { "Text": "Voltage", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Ohm's law states that:",
+    "Type": "MCQ", "Points": 2, "SubjectId": 2,
+    "Choices": [
+      { "Text": "V = I x R", "IsCorrect": true },
+      { "Text": "V = I / R", "IsCorrect": false },
+      { "Text": "I = V x R", "IsCorrect": false },
+      { "Text": "R = V x I", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "The formula for work done by a constant force is:",
+    "Type": "MCQ", "Points": 2, "SubjectId": 2,
+    "Choices": [
+      { "Text": "Force / Distance", "IsCorrect": false },
+      { "Text": "Force x Distance (when parallel to motion)", "IsCorrect": true },
+      { "Text": "Force x Time", "IsCorrect": false },
+      { "Text": "Mass x Velocity", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "The equation E = m x c^2 was introduced by:",
+    "Type": "MCQ", "Points": 2, "SubjectId": 2,
+    "Choices": [
+      { "Text": "Isaac Newton", "IsCorrect": false },
+      { "Text": "Albert Einstein", "IsCorrect": true },
+      { "Text": "Niels Bohr", "IsCorrect": false },
+      { "Text": "Galileo Galilei", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "What is the SI unit of pressure?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 2,
+    "Choices": [
+      { "Text": "Newton", "IsCorrect": false },
+      { "Text": "Pascal", "IsCorrect": true },
+      { "Text": "Joule", "IsCorrect": false },
+      { "Text": "Bar", "IsCorrect": false }
+    ]
+  },
+  { "Text": "Sound travels faster in vacuum than in air.", "Type": "TrueFalse", "Points": 1, "SubjectId": 2, "Choices": [ { "Text": "True", "IsCorrect": false }, { "Text": "False", "IsCorrect": true } ] },
+  { "Text": "The mass of an object is the same on the Moon as on Earth.", "Type": "TrueFalse", "Points": 1, "SubjectId": 2, "Choices": [ { "Text": "True", "IsCorrect": true }, { "Text": "False", "IsCorrect": false } ] },
+  { "Text": "In the absence of air resistance, all objects fall with the same acceleration.", "Type": "TrueFalse", "Points": 1, "SubjectId": 2, "Choices": [ { "Text": "True", "IsCorrect": true }, { "Text": "False", "IsCorrect": false } ] },
+  { "Text": "Friction always acts in the direction of motion.", "Type": "TrueFalse", "Points": 1, "SubjectId": 2, "Choices": [ { "Text": "True", "IsCorrect": false }, { "Text": "False", "IsCorrect": true } ] },
+  { "Text": "Energy can be created from nothing.", "Type": "TrueFalse", "Points": 1, "SubjectId": 2, "Choices": [ { "Text": "True", "IsCorrect": false }, { "Text": "False", "IsCorrect": true } ] },
+  {
+    "Text": "State Newton's three laws of motion and give an everyday example of each.",
+    "Type": "Essay", "Points": 5, "SubjectId": 2, "Choices": []
+  },
+  {
+    "Text": "Explain the difference between kinetic and potential energy and give one example of the conversion between them.",
+    "Type": "Essay", "Points": 5, "SubjectId": 2, "Choices": []
+  },
+
+  {
+    "Text": "Which C# keyword declares a compile-time constant?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 3,
+    "Choices": [
+      { "Text": "static", "IsCorrect": false },
+      { "Text": "const", "IsCorrect": true },
+      { "Text": "sealed", "IsCorrect": false },
+      { "Text": "fixed", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Which LINQ method filters a sequence?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 3,
+    "Choices": [
+      { "Text": "Select", "IsCorrect": false },
+      { "Text": "Where", "IsCorrect": true },
+      { "Text": "OrderBy", "IsCorrect": false },
+      { "Text": "Sum", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "In EF Core, which method explicitly loads related data?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 3,
+    "Choices": [
+      { "Text": "Load", "IsCorrect": false },
+      { "Text": "Include", "IsCorrect": true },
+      { "Text": "Select", "IsCorrect": false },
+      { "Text": "Attach", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "A C# interface can contain which of the following?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 3,
+    "Choices": [
+      { "Text": "Method signatures (and default implementations)", "IsCorrect": true },
+      { "Text": "Private fields", "IsCorrect": false },
+      { "Text": "Constructors only", "IsCorrect": false },
+      { "Text": "Static data storage only", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "An async method normally returns which of the following?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 3,
+    "Choices": [
+      { "Text": "void only", "IsCorrect": false },
+      { "Text": "Task or Task<T>", "IsCorrect": true },
+      { "Text": "Thread", "IsCorrect": false },
+      { "Text": "Action only", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Which collection behaves like LIFO (last in, first out)?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 3,
+    "Choices": [
+      { "Text": "Queue<T>", "IsCorrect": false },
+      { "Text": "Stack<T>", "IsCorrect": true },
+      { "Text": "List<T>", "IsCorrect": false },
+      { "Text": "Dictionary<TKey,TValue>", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Which statement about C# strings is correct?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 3,
+    "Choices": [
+      { "Text": "Strings are mutable", "IsCorrect": false },
+      { "Text": "Strings are immutable", "IsCorrect": true },
+      { "Text": "Strings are value types", "IsCorrect": false },
+      { "Text": "Strings cannot be concatenated", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "What does a record type in C# give you for free?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 3,
+    "Choices": [
+      { "Text": "Value-based equality (and immutability helpers)", "IsCorrect": true },
+      { "Text": "Automatic database mapping", "IsCorrect": false },
+      { "Text": "Thread safety", "IsCorrect": false },
+      { "Text": "Interface inheritance", "IsCorrect": false }
+    ]
+  },
+  { "Text": "C# supports multiple inheritance of classes.", "Type": "TrueFalse", "Points": 1, "SubjectId": 3, "Choices": [ { "Text": "True", "IsCorrect": false }, { "Text": "False", "IsCorrect": true } ] },
+  { "Text": "A try block must be followed by either a catch block or a finally block.", "Type": "TrueFalse", "Points": 1, "SubjectId": 3, "Choices": [ { "Text": "True", "IsCorrect": true }, { "Text": "False", "IsCorrect": false } ] },
+  { "Text": "An 'out' parameter must be assigned before the method returns.", "Type": "TrueFalse", "Points": 1, "SubjectId": 3, "Choices": [ { "Text": "True", "IsCorrect": true }, { "Text": "False", "IsCorrect": false } ] },
+  { "Text": "Nullable reference types catch potential null issues at compile time.", "Type": "TrueFalse", "Points": 1, "SubjectId": 3, "Choices": [ { "Text": "True", "IsCorrect": true }, { "Text": "False", "IsCorrect": false } ] },
+  { "Text": "In C#, 'readonly' fields can be changed inside constructors only.", "Type": "TrueFalse", "Points": 1, "SubjectId": 3, "Choices": [ { "Text": "True", "IsCorrect": true }, { "Text": "False", "IsCorrect": false } ] },
+  {
+    "Text": "Explain the difference between value types and reference types in C#, with one example of each.",
+    "Type": "Essay", "Points": 5, "SubjectId": 3, "Choices": []
+  },
+  {
+    "Text": "Explain the difference between IEnumerable and IQueryable in C#/LINQ and when you would use each.",
+    "Type": "Essay", "Points": 5, "SubjectId": 3, "Choices": []
+  },
+
+  {
+    "Text": "What is the capital of Egypt?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 4,
+    "Choices": [
+      { "Text": "Alexandria", "IsCorrect": false },
+      { "Text": "Cairo", "IsCorrect": true },
+      { "Text": "Giza", "IsCorrect": false },
+      { "Text": "Luxor", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "What is the chemical formula of water?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 4,
+    "Choices": [
+      { "Text": "CO2", "IsCorrect": false },
+      { "Text": "H2O", "IsCorrect": true },
+      { "Text": "NaCl", "IsCorrect": false },
+      { "Text": "O2", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Which is the largest planet in our solar system?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 4,
+    "Choices": [
+      { "Text": "Earth", "IsCorrect": false },
+      { "Text": "Saturn", "IsCorrect": false },
+      { "Text": "Jupiter", "IsCorrect": true },
+      { "Text": "Neptune", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Who invented the World Wide Web?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 4,
+    "Choices": [
+      { "Text": "Bill Gates", "IsCorrect": false },
+      { "Text": "Tim Berners-Lee", "IsCorrect": true },
+      { "Text": "Steve Jobs", "IsCorrect": false },
+      { "Text": "Charles Babbage", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Which planet is known as the Red Planet?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 4,
+    "Choices": [
+      { "Text": "Venus", "IsCorrect": false },
+      { "Text": "Mars", "IsCorrect": true },
+      { "Text": "Mercury", "IsCorrect": false },
+      { "Text": "Jupiter", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "DNA stands for:",
+    "Type": "MCQ", "Points": 2, "SubjectId": 4,
+    "Choices": [
+      { "Text": "Deoxyribonucleic acid", "IsCorrect": true },
+      { "Text": "Dinucleic acid", "IsCorrect": false },
+      { "Text": "Diribonucleic acid", "IsCorrect": false },
+      { "Text": "Deoxyribose nuclear acid", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "How many hours are there in a full day?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 4,
+    "Choices": [
+      { "Text": "12", "IsCorrect": false },
+      { "Text": "24", "IsCorrect": true },
+      { "Text": "18", "IsCorrect": false },
+      { "Text": "36", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Which continent is the Sahara Desert located in?",
+    "Type": "MCQ", "Points": 2, "SubjectId": 4,
+    "Choices": [
+      { "Text": "Asia", "IsCorrect": false },
+      { "Text": "Africa", "IsCorrect": true },
+      { "Text": "Australia", "IsCorrect": false },
+      { "Text": "South America", "IsCorrect": false }
+    ]
+  },
+  { "Text": "The Pacific Ocean is the largest ocean on Earth.", "Type": "TrueFalse", "Points": 1, "SubjectId": 4, "Choices": [ { "Text": "True", "IsCorrect": true }, { "Text": "False", "IsCorrect": false } ] },
+  { "Text": "Water boils at 100 degrees Celsius at standard atmospheric pressure.", "Type": "TrueFalse", "Points": 1, "SubjectId": 4, "Choices": [ { "Text": "True", "IsCorrect": true }, { "Text": "False", "IsCorrect": false } ] },
+  { "Text": "Mount Everest is part of the Himalayas.", "Type": "TrueFalse", "Points": 1, "SubjectId": 4, "Choices": [ { "Text": "True", "IsCorrect": true }, { "Text": "False", "IsCorrect": false } ] },
+  { "Text": "The Great Wall of China is visible from the Moon with the naked eye.", "Type": "TrueFalse", "Points": 1, "SubjectId": 4, "Choices": [ { "Text": "True", "IsCorrect": false }, { "Text": "False", "IsCorrect": true } ] },
+  { "Text": "Gold is heavier (denser) than silver.", "Type": "TrueFalse", "Points": 1, "SubjectId": 4, "Choices": [ { "Text": "True", "IsCorrect": true }, { "Text": "False", "IsCorrect": false } ] },
+  {
+    "Text": "Describe the water cycle and name its main stages.",
+    "Type": "Essay", "Points": 5, "SubjectId": 4, "Choices": []
+  },
+  {
+    "Text": "Discuss the importance of renewable energy sources and give two examples.",
+    "Type": "Essay", "Points": 5, "SubjectId": 4, "Choices": []
+  }
+]
