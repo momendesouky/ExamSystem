@@ -1,5 +1,6 @@
 using System.Threading.Tasks;
 using Shared.Dtos;
+using System.Collections.Generic;
 
 namespace Services.Abstractions.Contracts
 {
@@ -7,7 +8,8 @@ namespace Services.Abstractions.Contracts
     {
         Task<UserDto> RegisterAsync(RegisterDto dto);
         Task<UserDto> LoginAsync(LoginDto dto);
-        Task<UserDto> RefreshTokenAsync(RefreshTokenDto dto);
-        Task<bool> RevokeTokenAsync(RefreshTokenDto dto);
+        Task<UserDto> RefreshTokenAsync();
+        Task<bool> RevokeTokenAsync();
+        Task<IEnumerable<DirectoryUserDto>> GetUsersAsync();
     }
 }

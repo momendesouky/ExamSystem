@@ -9,5 +9,6 @@ namespace Shared.Dtos
         public int DurationMinutes { get; set; }
         public int RemainingMinutes { get; set; }
         public List<QuestionForStudentDto> Questions { get; set; } = new();
+        public List<AnswerInputDto> Answers { get; set; } = new();
     }
 }

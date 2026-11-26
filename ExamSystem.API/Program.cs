@@ -22,9 +22,6 @@ namespace ExamSystem.API
         public static async Task Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
-
-            
-
             builder.Services.AddControllers().AddJsonOptions(options =>
                     options.JsonSerializerOptions.Converters.Add(new JsonStringEnumConverter()));
             
@@ -57,6 +54,19 @@ namespace ExamSystem.API
                     ValidateIssuerSigningKey = true,
                     IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(builder.Configuration["Jwt:Key"]!))
                 };
+                options.Events = new JwtBearerEvents
+                {
+                    OnMessageReceived = context =>
+                    {
+                        if (string.IsNullOrEmpty(context.Token))
+                        {
+                            var cookieToken = context.Request.Cookies["access_token"];
+                            if (!string.IsNullOrEmpty(cookieToken))
+                                context.Token = cookieToken;
+                        }
+                        return Task.CompletedTask;
+                    }
+                };
             });
 
             builder.Services.AddScoped<IDataSeeding, DataSeeding>();
@@ -64,11 +74,14 @@ namespace ExamSystem.API
             builder.Services.AddAutoMapper(cfg => { }, typeof(AssemblyRefrence).Assembly);
             builder.Services.AddScoped<IServiceManager, ServiceManager>();
 
+            builder.Services.AddHttpContextAccessor();
+
             builder.Services.AddCors(options =>
                 options.AddPolicy("ui", policy =>
                     policy.WithOrigins("http://localhost:4200")
                           .AllowAnyHeader()
-                          .AllowAnyMethod()));
+                          .AllowAnyMethod()
+                          .AllowCredentials()));
 
             var app = builder.Build();
 

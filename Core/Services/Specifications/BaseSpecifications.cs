@@ -17,7 +17,6 @@ namespace Services.Specifications
         {
             IncludeExpressions.Add(IncludeExpression);
         }
-
         public List<string> IncludeStrings { get; } = new();
         protected void AddIncludes(string IncludePath)
         {

@@ -9,7 +9,6 @@ namespace Presistence.Data.Configurations
         public void Configure(EntityTypeBuilder<ExamQuestion> builder)
         {
             builder.HasIndex(eq => new { eq.ExamId, eq.QuestionId }).IsUnique();
-
             builder.HasOne(eq => eq.Question)
                 .WithMany()
                 .HasForeignKey(eq => eq.QuestionId)

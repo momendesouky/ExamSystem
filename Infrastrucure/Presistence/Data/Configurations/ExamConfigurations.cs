@@ -12,13 +12,10 @@ namespace Presistence.Data.Configurations
             builder.Property(e => e.InstructorId).IsRequired().HasMaxLength(64);
             builder.Property(e => e.InstructorName).IsRequired().HasMaxLength(150);
             builder.Property(e => e.PassingScore).HasColumnType("decimal(6,2)");
-
             builder.HasOne(e => e.Subject)
                 .WithMany()
                 .HasForeignKey(e => e.SubjectId)
                 .OnDelete(DeleteBehavior.Restrict);
-
-            
             builder.HasMany(e => e.ExamQuestions)
                 .WithOne(eq => eq.Exam!)
                 .HasForeignKey(eq => eq.ExamId)

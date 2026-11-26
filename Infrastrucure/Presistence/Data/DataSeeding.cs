@@ -94,9 +94,7 @@ namespace Presistence.Data
                 };
                 var result = await _userManager.CreateAsync(user, instructor.Password);
                 if (!result.Succeeded) continue;
-
                 await _userManager.AddToRoleAsync(user, instructor.Role);
-
                 foreach (var subjectId in instructor.SubjectIds)
                 {
                     await _context.InstructorSubjects.AddAsync(new InstructorSubject
@@ -108,18 +106,15 @@ namespace Presistence.Data
                 await _context.SaveChangesAsync();
             }
         }
-
         private async Task SeedStudentsAsync()
         {
             var studentsData = File.OpenRead("../Infrastrucure/Presistence/Data/DataSeed/students.json");
             var students = await JsonSerializer.DeserializeAsync<List<StudentSeed>>(studentsData, _jsonOptions);
             if (students == null) return;
-
             foreach (var student in students)
             {
                 if (await _userManager.FindByEmailAsync(student.Email) is not null)
                     continue;
-
                 var user = new AppUser
                 {
                     UserName = student.UserName,
@@ -132,7 +127,6 @@ namespace Presistence.Data
             }
             await _context.SaveChangesAsync();
         }
-
         private async Task SeedQuestionsAsync()
         {
             if (!_context.Questions.Any())
@@ -166,19 +160,16 @@ namespace Presistence.Data
         private async Task SeedExamsAsync()
         {
             if (_context.Exams.Any()) return;
-
             var examsData = File.OpenRead("../Infrastrucure/Presistence/Data/DataSeed/exams.json");
             var exams = await JsonSerializer.DeserializeAsync<List<ExamSeed>>(examsData, _jsonOptions);
             if (exams == null) return;
 
             int.TryParse(_configuration["ExamSettings:MaxAttempts"], out var maxAttempts);
             if (maxAttempts <= 0) maxAttempts = 3;
-
             foreach (var examSeed in exams)
             {
                 var instructor = await _userManager.FindByNameAsync(examSeed.InstructorUserName);
                 if (instructor is null) continue;
-
                 await _context.Exams.AddAsync(new Exam
                 {
                     Title = examSeed.Title,

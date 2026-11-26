@@ -13,5 +13,23 @@ namespace Presentation.Controllers
         [Authorize]
         public async Task<ActionResult<IEnumerable<SubjectDto>>> GetAllSubjectsAsync()
             => Ok(await serviceManager.SubjectService.GetAllSubjectsAsync());
+
+        [HttpPost]
+        [Authorize(Roles = "Admin")]
+        public async Task<ActionResult<SubjectDto>> CreateSubjectAsync(SubjectDto dto)
+            => Ok(await serviceManager.SubjectService.CreateSubjectAsync(dto));
+
+        [HttpPut("{id:int}")]
+        [Authorize(Roles = "Admin")]
+        public async Task<ActionResult<SubjectDto>> UpdateSubjectAsync(int id, SubjectDto dto)
+            => Ok(await serviceManager.SubjectService.UpdateSubjectAsync(id, dto));
+
+        [HttpDelete("{id:int}")]
+        [Authorize(Roles = "Admin")]
+        public async Task<IActionResult> DeleteSubjectAsync(int id)
+        {
+            await serviceManager.SubjectService.DeleteSubjectAsync(id);
+            return NoContent();
+        }
     }
 }

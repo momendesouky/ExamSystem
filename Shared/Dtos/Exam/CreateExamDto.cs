@@ -7,7 +7,6 @@ namespace Shared.Dtos
         public int DurationMinutes { get; set; }
         public decimal? PassingScore { get; set; }
         public List<int> QuestionIds { get; set; } = new();
-        
         public List<CreateEssayDto> Essays { get; set; } = new();
     }
 }

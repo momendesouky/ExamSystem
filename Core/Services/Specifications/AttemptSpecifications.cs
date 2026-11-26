@@ -1,8 +1,7 @@
 using Domain.Entities.AttemptModule;
-
+using Services.Specifications;
 namespace Services.Specifications
 {
-    
     internal class AttemptsOfStudentSpecification : BaseSpecifications<Attempt, int>
     {
         public AttemptsOfStudentSpecification(string studentId)
@@ -11,11 +10,7 @@ namespace Services.Specifications
             AddIncludes("Exam");
         }
     }
-}
-
-namespace Services.Specifications
-{
-    
+}   
     internal class StudentAttemptsOfExamSpecification : BaseSpecifications<Attempt, int>
     {
         public StudentAttemptsOfExamSpecification(string studentId, int examId)
@@ -23,10 +18,6 @@ namespace Services.Specifications
         {
         }
     }
-}
-
-namespace Services.Specifications
-{
     
     internal class AttemptFullSpecification : BaseSpecifications<Attempt, int>
     {
@@ -38,11 +29,7 @@ namespace Services.Specifications
             AddIncludes("Answers.Choice");
         }
     }
-}
 
-namespace Services.Specifications
-{
-    
     internal class AttemptsToReviewSpecification : BaseSpecifications<Attempt, int>
     {
         public AttemptsToReviewSpecification(int examId)
@@ -51,4 +38,4 @@ namespace Services.Specifications
             AddIncludes("Exam");
         }
     }
-}
+

@@ -8,9 +8,7 @@ namespace Domain.Entities.ExamModule
 {
     public class Exam : BaseEntity<int>
     {
-        
         public const string SystemInstructorId = "SYSTEM";
-
         public string? Title { get; set; }
         public int SubjectId { get; set; }
         public Subject? Subject { get; set; }

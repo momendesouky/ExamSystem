@@ -1,6 +1,6 @@
 using Domain.Entities.ExamModule;
 using System.Linq.Expressions;
-
+using Services.Specifications;
 namespace Services.Specifications
 {
     
@@ -13,11 +13,7 @@ namespace Services.Specifications
             AddIncludes("ExamQuestions.Question.Choices");
         }
     }
-}
-
-namespace Services.Specifications
-{
-    
+}   
     internal class AvailableExamsSpecification : BaseSpecifications<Exam, int>
     {
         public AvailableExamsSpecification() : base(e => e.IsPublished && !e.IsGenerated)
@@ -25,12 +21,7 @@ namespace Services.Specifications
             AddIncludes(e => e.Subject);
             AddIncludes(e => e.ExamQuestions);
         }
-    }
-}
-
-namespace Services.Specifications
-{
-    
+    }   
     internal class InstructorExamsSpecification : BaseSpecifications<Exam, int>
     {
         public InstructorExamsSpecification(string instructorId) : base(e => e.InstructorId == instructorId)
@@ -39,4 +30,4 @@ namespace Services.Specifications
             AddIncludes(e => e.ExamQuestions);
         }
     }
-}
+

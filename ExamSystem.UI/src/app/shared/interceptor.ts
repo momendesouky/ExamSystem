@@ -7,10 +7,6 @@ import { Auth } from './auth';
 import { Api, UserDto } from './api';
 import { ToastService } from './toast';
 
-/**
- * Ensures several parallel requests failing with 401 share ONE refresh call
- * instead of hammering /auth/refresh with the (now-rotated) same token.
- */
 @Injectable({ providedIn: 'root' })
 class TokenRefresher {
   private api = inject(Api);
@@ -19,7 +15,6 @@ class TokenRefresher {
   refresh(refreshToken: string): Observable<UserDto> {
     if (!this.pending$) {
       this.pending$ = this.api.refresh(refreshToken).pipe(share());
-      // Reset the shared slot once the refresh call settles.
       this.pending$.subscribe({
         error: () => (this.pending$ = null),
         complete: () => (this.pending$ = null),
@@ -29,7 +24,7 @@ class TokenRefresher {
   }
 }
 
-const REDIRECT_HEADER = 'X-Retry-Auth'; // marks the retry so we never loop
+const REDIRECT_HEADER = 'X-Retry-Auth';
 
 export function appInterceptor(req: HttpRequest<unknown>, next: HttpHandlerFn) {
   const auth = inject(Auth);
@@ -42,7 +37,6 @@ export function appInterceptor(req: HttpRequest<unknown>, next: HttpHandlerFn) {
       const isAuthEndpoint = req.url.includes('/auth/');
       const alreadyRetried = req.headers.get(REDIRECT_HEADER) === '1';
 
-      // Access token expired → try to mint a fresh pair, then replay the original request once.
       if (err.status === 401 && !isAuthEndpoint && !alreadyRetried && auth.refreshToken) {
         return refresher.refresh(auth.refreshToken).pipe(
           switchMap(user => {

@@ -1,98 +1,124 @@
-# ExamSystem API — Endpoint Reference
+# ExamSystem API — Endpoint Documentation
 
-Base URL (dev): `http://localhost:5030/api`
+Base URL: `https://<host>/api` (all routes are prefixed with `/api`)
 
-**Auth legend**
+## Authentication (Cookies)
 
-| Mark | Meaning |
-|---|---|
-| 🔓 | Anonymous — no token needed |
-| 🔑 | Any authenticated user (Student *or* Instructor) |
-| 🟢 | Students only — `[Authorize(Roles = "Student")]` |
-| 📚 | Instructors only — `[Authorize(Roles = "Instructor")]` |
+The API issues two **HTTP-only** cookies on successful login/register/refresh:
 
-Tokens: login/register return an **access JWT** (30 min, `Jwt:DurationInMinutes`) and a
-**refresh token** (7 days, `Jwt:RefreshDurationInDays`). The client sends
-`Authorization: Bearer <access token>`; when it expires the UI auto-calls `/auth/refresh`
-(retry-once) and on failure signs out.
+| Cookie | Purpose | Lifetime |
+|--------|---------|----------|
+| `access_token` | JWT access token sent on every authenticated request | 15 minutes (configurable via `Jwt:DurationInMinutes`) |
+| `refresh_token` | Raw refresh token used to obtain a new access token | 7 days (configurable via `Jwt:RefreshDurationInDays`) |
 
----
+Both cookies are `HttpOnly`, `Path=/`, and `Secure=true` in production. In development they are `Secure=false` with `SameSite=Lax`; in production `SameSite=None` (requires HTTPS).
 
-## 1. AuthController — accounts & sessions
+The JWT Bearer middleware reads the access token from the `access_token` cookie. The `Authorization: Bearer <token>` header is still supported for existing clients.
 
-| Endpoint | Auth | Request body | What it does | Errors |
-|---|---|---|---|---|
-| `POST /auth/register` | 🔓 | `{ "displayName", "email", "password" }` | Creates an account (UserName = email), assigns the **Student** role (instructors are seeded, never self-registered). Returns full session: user info + access token + refresh token. | 400 — email already registered / weak password rules |
-| `POST /auth/login` | 🔓 | `{ "email", "password" }` | Validates credentials, returns user info, roles, and a **token pair** (access + refresh). | 404 / 400 — *"Wrong email or password."* |
-| `POST /auth/refresh` | 🔓 | `{ "token": "<refreshToken>" }` | Looks up the token's **SHA-256 hash** — must exist, be unrevoked, unexpired. Issues a **new access + refresh pair and rotates**: old row marked `RevokedOn` + linked via `ReplacedByToken`. | 400 — invalid / *"Revoked refresh token."* / *"Expired refresh token — please sign in again."* |
-| `POST /auth/logout` | 🔓 | `{ "token": "<refreshToken>" }` | Server-side sign-out: marks the token row `RevokedOn` so nothing new can ever be minted from it. Always **`204 No Content`** (unknown / already-revoked token = harmless no-op). Works even when the access token is already expired — it does not require any JWT. | — (never errors) |
+> **Frontend:** send requests with credentials so the browser attaches the HTTP-only cookies:
+> - `fetch(url, { credentials: 'include', ... })`
+> - `axios.defaults.withCredentials = true`
 
 ---
 
-## 2. SubjectsController — subject catalog
+## AuthController — `api/auth`
 
-| Endpoint | Auth | Request body | What it does | Errors |
-|---|---|---|---|---|
-| `GET /subjects` | 🔑 | — | Lists all subjects (`id`, `name`) — the 4 seeded: Math, Physics, Programming, General Knowledge. Used for login chips, the student practice picker, and the instructor's subject selector when composing exams. No CRUD — subjects exist only via seeding. | — |
+| Method | Endpoint | Auth | Body | Description |
+|--------|----------|------|------|-------------|
+| `POST` | `/auth/register` | Anonymous | `RegisterDto` | Register a new user (assigned role: Student). Issues access + refresh cookies. |
+| `POST` | `/auth/login` | Anonymous | `LoginDto` | Authenticate by email + password. Issues access + refresh cookies. |
+| `GET` | `/auth/users` | Authorized (any role) | — | List all users with ID, display name, email, roles. |
+| `POST` | `/auth/refresh` | Anonymous | — | Reads `refresh_token` cookie, validates/rotates it, issues new access + refresh cookies. |
+| `POST` | `/auth/logout` | Anonymous | — | Revokes the refresh token from the cookie and deletes both `access_token` and `refresh_token` cookies. Returns `204 No Content`. |
 
----
-
-## 3. QuestionsController — question bank (whole controller 📚)
-
-| Endpoint | Auth | Request body | What it does | Errors |
-|---|---|---|---|---|
-| `GET /questions` | 📚 | — | The bank **scoped to this instructor's subjects** (via `InstructorSubjects`). Includes choices **with `isCorrect`** — the answer key, only exposed to the owner. | — |
-| `POST /questions` | 📚 | `{ "text", "type": "MCQ"\|"TrueFalse"\|"Essay", "points", "subjectId", "choices": [{ "text", "isCorrect" }] }` | Adds a reusable bank question (`IsBank = true`). Validates: instructor teaches the subject, correct choice count per type, exactly one correct choice. | 400 — not your subject / invalid choices / **essays not accepted via bank** (they're created inside exam composition) |
-
----
-
-## 4. ExamsController
-
-| Endpoint | Auth | Request body | What it does | Errors |
-|---|---|---|---|---|
-| `GET /exams/my` | 📚 | — | All exams **created by this instructor** (matching `Exam.InstructorId`), drafts included, with `questionsCount`. | — |
-| `POST /exams` | 📚 | `{ "title", "subjectId", "durationMinutes", "passingScore?", "questionIds": [..], "essays": [{ "text", "points" }] }` | Composes an exam: bank questions must exist, belong to the same subject, and can't be essays (*"essays … the instructor writes them himself"* → inline). Each `essays[]` entry becomes a new `IsBank = false` Question. Saved **unpublished**, `MaxAttempts` from settings (3). | 400 — doesn't teach subject / missing bank question / wrong-subject question / essay chosen from bank; requires ≥1 question in total |
-| `PATCH /exams/{id}/publish` | 📚 | — (`{}`) | Publish/unpublish own exam. Only the creator can publish (400 otherwise); needs ≥1 question. | 404 unknown exam; 400 not yours / no questions |
-| `GET /exams/available` | 🔑 | — | Published exams relevant to the caller: for students — published + attempt budget not exhausted; for instructors — their own published exams. Includes `questionsCount`. | — |
+### DTOs
+- `RegisterDto`: `{ email, password, displayName }`
+- `LoginDto`: `{ email, password }`
+- `UserDto` (response): `{ id, displayName, email, roles[], refreshTokenExpiresOn }` — **tokens are NOT returned in the body**; they live in cookies only.
 
 ---
 
-## 5. AttemptsController — the exam hall (whole controller 🟢)
+## ExamsController — `api/exams`
 
-| Endpoint | Auth | Request body | What it does | Errors |
-|---|---|---|---|---|
-| `POST /attempts/start/{examId}` | 🟢 | — (`{}`) | Starts an attempt: exam must be published, attempts used ≤ `MaxAttempts`. Creates the `Attempt` (status `InProgress`), one `AttemptAnswer` row per question, fixes the `QuestionOrder`, returns the paper: title, duration, `remainingMinutes`, and **sanitized questions** (choices carry no `isCorrect`). | 400 — not published / attempts exhausted; 404 unknown exam |
-| `POST /attempts/generate/{subjectId}` | 🟢 | — (`{}`), query `?count=10` | Builds a **practice paper**: picks `count` random bank questions of the subject, creates an `IsGenerated`, unpublished exam, and starts an attempt on it immediately. | 400 — not enough bank questions |
-| `GET /attempts/{attemptId}` | 🟢 | — | Resumes an InProgress attempt (ownership check) after a refresh/reconnect: same sanitized paper + live `remainingMinutes`. | 400 — not yours / already submitted; 404 unknown |
-| `POST /attempts/{attemptId}/submit` | 🟢 | `{ "answers": [{ "questionId", "choiceId?", "essayText?" }] }` | Final sweep of an attempt: MCQ/TrueFalse — exact `choiceId` matching the flagged correct choice scores full `Points` (0 otherwise); essays store `essayText` and stay unscored. Sets `AutoScore`, `SubmittedAt`, status → **`Submitted`**. Returns `SubmitResultDto` (autoScore, totalObjectivePoints, essay points pending review). | 400 — not yours / not InProgress / time rules; 404 unknown |
-| `GET /attempts/mine` | 🟢 | — | The student's transcript: every attempt across exams (#, scores, status, pass verdicts). | — |
-
----
-
-## 6. ReviewController — instructor grading (whole controller 📚)
-
-| Endpoint | Auth | Request body | What it does | Errors |
-|---|---|---|---|---|
-| `GET /review/exams/{examId}/attempts` | 📚 | — | The grading queue for **an exam you own** — only `Status == Submitted` attempts (just finished, essays pending). | 400 — *"You can only review attempts of your own exams."*; 404 unknown exam |
-| `GET /review/attempts/{attemptId}` | 📚 | — | Full answer sheet of an owned attempt, ordered by the exam's fixed question order: question text, choices + `isCorrect`, student's picked choice + correctness, `essayText` / `essayScore`. | 400 — attempt's exam isn't yours |
-| `POST /review/attempts/{attemptId}/grade` | 📚 | `[ { "answerId", "score" } ]` | Grades one or more **essay** answers: refuses non-submitted attempts, non-essay answers (*"scored automatically"*), and scores outside `0..points`. Writes `EssayScore`. | 400 — *"Send at least one essay grade."* / unknown answer / not essay / out of range; ownership checks |
-| `POST /review/attempts/{attemptId}/finalize` | 📚 | — (`{}`) | Closes the attempt: **every essay must already be graded** → `FinalScore = AutoScore + Σ EssayScore`, `Passed = FinalScore >= PassingScore`, status → **`Graded`** (permanent). | 400 — *"N essay answer(s) are not graded yet."* / already finalized; ownership checks |
+| Method | Endpoint | Auth | Roles | Body | Description |
+|--------|----------|------|-------|------|-------------|
+| `GET` | `/exams/my` | Authorized | Instructor | — | Get exams owned by the current instructor. |
+| `POST` | `/exams` | Authorized | Instructor | `CreateExamDto` | Create a new exam. |
+| `PUT` | `/exams/{id:int}` | Authorized | Instructor, Admin | `CreateExamDto` | Update an exam (Admin can update any; instructor only their own). |
+| `DELETE` | `/exams/{id:int}` | Authorized | Instructor, Admin | — | Delete an exam. |
+| `PATCH` | `/exams/{id:int}/publish` | Authorized | Instructor | — | Publish/unpublish an exam. |
+| `POST` | `/exams/generate/{subjectId:int}` | Authorized | Student | — | Generate an exam for a subject (query `count`, default 10). |
+| `GET` | `/exams/available` | Authorized | any | — | Get published exams available for students to take. |
 
 ---
 
-## Cross-cutting security rules
+## AttemptsController — `api/attempts`
 
-- **Role gates at controller level** — `AttemptsController` is all-Student, `ReviewController` / `QuestionsController` all-Instructor.
-- **Ownership re-checked inside services** — even with a valid token, an attempt/exam belonging to someone else responds `400` ("not yours") rather than leaking data.
-- **Answer keys never travel to students** — student-facing DTOs strip `isCorrect` and any correct-choice flag.
-- **Refresh tokens are stored only as SHA-256 hashes**; the raw token lives only in the browser's local storage. Rotation invalidates used tokens; logout revokes them.
+| Method | Endpoint | Auth | Roles | Body | Description |
+|--------|----------|------|-------|------|-------------|
+| `POST` | `/attempts/start/{examId:int}` | Authorized | Student | — | Start (or resume) an attempt for an exam. Enforces server-side time-limit: expired attempts are marked `Expired` and count toward the attempt limit. |
+| `GET` | `/attempts/{attemptId:int}` | Authorized | Student | — | Get an in-progress attempt for taking (questions + order). Rejects if expired. |
+| `POST` | `/attempts/{attemptId:int}/submit` | Authorized | Student | `SubmitAttemptDto` | Submit answers. Enforces server-side deadline: if expired, marks `Expired` and rejects without accepting answers. |
+| `GET` | `/attempts/mine` | Authorized | Student | — | Get the current student's attempts. |
 
-## Auth flow recap (implemented)
+> **Time-limit enforcement:** The deadline is `StartedAt + DurationMinutes`. If `DateTime.UtcNow >= deadline`, the attempt is marked `Expired`, `SubmittedAt` is set, and changes are saved. No answers are accepted or graded after expiry.
+
+---
+
+## QuestionsController — `api/questions`
+
+| Method | Endpoint | Auth | Roles | Body | Description |
+|--------|----------|------|-------|------|-------------|
+| `GET` | `/questions` | Authorized | Instructor | — | Get the instructor's question bank. |
+| `POST` | `/questions` | Authorized | Instructor | `CreateQuestionDto` | Add a question to the bank. |
+| `PUT` | `/questions/{id:int}` | Authorized | Instructor | `CreateQuestionDto` | Update a question. |
+| `DELETE` | `/questions/{id:int}` | Authorized | Instructor | — | Delete a question. |
+
+---
+
+## ReviewController — `api/review`
+
+| Method | Endpoint | Auth | Roles | Body | Description |
+|--------|----------|------|-------|------|-------------|
+| `GET` | `/review/exams/{examId:int}/attempts` | Authorized | Instructor | — | Get submitted attempts awaiting essay review for an exam. |
+| `GET` | `/review/attempts/{attemptId:int}` | Authorized | Instructor | — | Get a single attempt for review. |
+| `POST` | `/review/attempts/{attemptId:int}/grade` | Authorized | Instructor | `List<GradeEssayDto>` | Grade essay answers for an attempt. |
+| `POST` | `/review/attempts/{attemptId:int}/finalize` | Authorized | Instructor | — | Finalize an attempt (compute final score/pass). |
+
+---
+
+## SubjectsController — `api/subjects`
+
+| Method | Endpoint | Auth | Roles | Body | Description |
+|--------|----------|------|-------|------|-------------|
+| `GET` | `/subjects` | Authorized | any | — | List all subjects. |
+| `POST` | `/subjects` | Authorized | Admin | `SubjectDto` | Create a subject. |
+| `PUT` | `/subjects/{id:int}` | Authorized | Admin | `SubjectDto` | Update a subject. |
+| `DELETE` | `/subjects/{id:int}` | Authorized | Admin | — | Delete a subject. |
+
+---
+
+## Roles
+
+| Role | Can |
+|------|-----|
+| `Student` | Start/take/submit attempts; view own attempts. |
+| `Instructor` | Manage own exams/questions; review/grade attempts; view users. |
+| `Admin` | Manage any exam; manage subjects; view users. |
+
+---
+
+## Build / Run Notes
+
+The auth changes compile cleanly. The solution reports **4 pre-existing build errors** in unrelated files (`AttemptService` / `ExamService` interface mismatches) that were present before this work and are not related to authentication:
+
+- `AttemptService` does not implement `IAttemptService.GenerateExamAsync` / `SaveProgressAsync`
+- `ExamService` does not implement `IExamService.UpdateExamAsync` / `DeleteExamAsync`
+
+These must be resolved separately before the whole solution builds/runs. Once resolved, run:
 
 ```
-login/register ──▶ access (30 min) + refresh (7 d)  ──▶ localStorage
-   │
-   ├── API call 401 (expired) ──▶ /auth/refresh ──▶ new pair (old rotated away) ──▶ retry once
-   │                                     └─ fail ──▶ logout + redirect to /login
-   └── Sign out button ──▶ /auth/logout (revokes refresh row) ──▶ clear local session
+dotnet run --project ExamSystem.API
 ```
+
+The API listens on the configured URLs (see `launchSettings.json` / `ASPNETCORE_URLS`). OpenAPI docs are available at `/openapi/v1.json` in Development.

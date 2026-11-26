@@ -21,7 +21,6 @@ export class Auth {
   get token(): string | null { return this.user()?.token ?? null; }
   get refreshToken(): string | null { return this.user()?.refreshToken ?? null; }
 
-  /** Token sealed in storage is only ever the short-lived access token. */
   set(user: UserDto) {
     const s: Session = {
       id: user.id, displayName: user.displayName, email: user.email, roles: user.roles,
@@ -31,15 +30,13 @@ export class Auth {
     this.user.set(s);
   }
 
-  /** Clears the local session only (no server call). */
   logout() { localStorage.removeItem('exam-session'); this.user.set(null); }
 
-  /** Revokes the refresh token server-side, then clears the local session. */
   async serverLogout(): Promise<void> {
     const rt = this.refreshToken;
     try {
       if (rt) await firstValueFrom(this.api.logout(rt));
-    } catch { /* best-effort: the local session is cleared regardless */ }
+    } catch {}
     finally { this.logout(); }
   }
 

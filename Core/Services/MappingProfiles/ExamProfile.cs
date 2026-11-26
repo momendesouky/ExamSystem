@@ -20,18 +20,12 @@ namespace Services.MappingProfiles
             CreateMap<Question, QuestionDto>()
                 .ForMember(d => d.Type, opt => opt.MapFrom(s => s.Type.ToString()))
                 .ForMember(d => d.SubjectName, opt => opt.MapFrom(s => s.Subject!.Name));
-
-            
             CreateMap<Exam, ExamDto>()
                 .ForMember(d => d.SubjectName, opt => opt.MapFrom(s => s.Subject!.Name))
                 .ForMember(d => d.QuestionsCount, opt => opt.MapFrom(s => s.ExamQuestions.Count));
-
-            
             CreateMap<Attempt, AttemptDto>()
                 .ForMember(d => d.ExamTitle, opt => opt.MapFrom(s => s.Exam!.Title))
                 .ForMember(d => d.Status, opt => opt.MapFrom(s => s.Status.ToString()));
-
-            
             CreateMap<Attempt, ReviewAttemptDto>()
                 .ForMember(d => d.AttemptId, opt => opt.MapFrom(s => s.Id))
                 .ForMember(d => d.ExamTitle, opt => opt.MapFrom(s => s.Exam!.Title))

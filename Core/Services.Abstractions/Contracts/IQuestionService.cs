@@ -8,5 +8,7 @@ namespace Services.Abstractions.Contracts
     {
         Task<IEnumerable<QuestionDto>> GetBankForInstructorAsync(string instructorId);
         Task<QuestionDto> AddQuestionToBankAsync(string instructorId, CreateQuestionDto dto);
+        Task<QuestionDto> UpdateQuestionAsync(int questionId, string instructorId, CreateQuestionDto dto);
+        Task DeleteQuestionAsync(int questionId, string instructorId);
     }
 }

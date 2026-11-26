@@ -16,13 +16,10 @@ namespace Services.Implementations
         {
             var attempt = await _unitOfWork.GetRepository<Attempt, int>().GetByIdAsync(new AttemptFullSpecification(attemptId))
                 ?? throw new NotFoundException($"Attempt with id {attemptId} not found.");
-
             if (attempt.Exam!.InstructorId != instructorId)
                 throw new BadRequestException("This attempt belongs to an exam that is not yours.");
-
             return attempt;
         }
-
         public async Task<IEnumerable<ReviewAttemptDto>> GetAttemptsToReviewAsync(int examId, string instructorId)
         {
             
