@@ -3,6 +3,78 @@
   "WorkspaceRootPath": "C:\\Users\\momen\\source\\repos\\ExamSystem\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\services\\implementations\\attemptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\implementations\\attemptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\services\\helpers\\scorehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\helpers\\scorehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC9AC9E-1D6F-9F37-C3EB-B190FB30F63A}|Infrastrucure\\Presentation\\Presentation.csproj|c:\\users\\momen\\source\\repos\\examsystem\\infrastrucure\\presentation\\controllers\\attemptscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC9AC9E-1D6F-9F37-C3EB-B190FB30F63A}|Infrastrucure\\Presentation\\Presentation.csproj|solutionrelative:infrastrucure\\presentation\\controllers\\attemptscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB5B25B5-2153-E7A6-9F66-0620216F1906}|Infrastrucure\\Presistence\\Presistence.csproj|c:\\users\\momen\\source\\repos\\examsystem\\infrastrucure\\presistence\\data\\configurations\\attemptconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB5B25B5-2153-E7A6-9F66-0620216F1906}|Infrastrucure\\Presistence\\Presistence.csproj|solutionrelative:infrastrucure\\presistence\\data\\configurations\\attemptconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB5B25B5-2153-E7A6-9F66-0620216F1906}|Infrastrucure\\Presistence\\Presistence.csproj|c:\\users\\momen\\source\\repos\\examsystem\\infrastrucure\\presistence\\data\\configurations\\attemptanswerconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB5B25B5-2153-E7A6-9F66-0620216F1906}|Infrastrucure\\Presistence\\Presistence.csproj|solutionrelative:infrastrucure\\presistence\\data\\configurations\\attemptanswerconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DB9935B-679C-C53D-3174-AF920142537E}|Core\\Domain\\Domain.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\domain\\entities\\exammodule\\examquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DB9935B-679C-C53D-3174-AF920142537E}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entities\\exammodule\\examquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\services\\implementations\\examservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\implementations\\examservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC9AC9E-1D6F-9F37-C3EB-B190FB30F63A}|Infrastrucure\\Presentation\\Presentation.csproj|c:\\users\\momen\\source\\repos\\examsystem\\infrastrucure\\presentation\\controllers\\examscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC9AC9E-1D6F-9F37-C3EB-B190FB30F63A}|Infrastrucure\\Presentation\\Presentation.csproj|solutionrelative:infrastrucure\\presentation\\controllers\\examscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\services\\implementations\\questionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\implementations\\questionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB5B25B5-2153-E7A6-9F66-0620216F1906}|Infrastrucure\\Presistence\\Presistence.csproj|c:\\users\\momen\\source\\repos\\examsystem\\infrastrucure\\presistence\\data\\dataseed\\instructors.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FB5B25B5-2153-E7A6-9F66-0620216F1906}|Infrastrucure\\Presistence\\Presistence.csproj|solutionrelative:infrastrucure\\presistence\\data\\dataseed\\instructors.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB5B25B5-2153-E7A6-9F66-0620216F1906}|Infrastrucure\\Presistence\\Presistence.csproj|c:\\users\\momen\\source\\repos\\examsystem\\infrastrucure\\presistence\\data\\dataseed\\admin.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FB5B25B5-2153-E7A6-9F66-0620216F1906}|Infrastrucure\\Presistence\\Presistence.csproj|solutionrelative:infrastrucure\\presistence\\data\\dataseed\\admin.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DB9935B-679C-C53D-3174-AF920142537E}|Core\\Domain\\Domain.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\domain\\entities\\identitymodule\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DB9935B-679C-C53D-3174-AF920142537E}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entities\\identitymodule\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\services\\implementations\\subjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\implementations\\subjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{949FA32A-4CF3-C0E1-6A94-52C6DAE00915}|ExamSystem.API\\ExamSystem.API.csproj|c:\\users\\momen\\source\\repos\\examsystem\\examsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{949FA32A-4CF3-C0E1-6A94-52C6DAE00915}|ExamSystem.API\\ExamSystem.API.csproj|solutionrelative:examsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{949FA32A-4CF3-C0E1-6A94-52C6DAE00915}|ExamSystem.API\\ExamSystem.API.csproj|c:\\users\\momen\\source\\repos\\examsystem\\examsystem.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{949FA32A-4CF3-C0E1-6A94-52C6DAE00915}|ExamSystem.API\\ExamSystem.API.csproj|solutionrelative:examsystem.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC9AC9E-1D6F-9F37-C3EB-B190FB30F63A}|Infrastrucure\\Presentation\\Presentation.csproj|c:\\users\\momen\\source\\repos\\examsystem\\infrastrucure\\presentation\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC9AC9E-1D6F-9F37-C3EB-B190FB30F63A}|Infrastrucure\\Presentation\\Presentation.csproj|solutionrelative:infrastrucure\\presentation\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DB9935B-679C-C53D-3174-AF920142537E}|Core\\Domain\\Domain.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\domain\\entities\\identitymodule\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DB9935B-679C-C53D-3174-AF920142537E}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entities\\identitymodule\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{FB5B25B5-2153-E7A6-9F66-0620216F1906}|Infrastrucure\\Presistence\\Presistence.csproj|c:\\users\\momen\\source\\repos\\examsystem\\infrastrucure\\presistence\\presistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{FB5B25B5-2153-E7A6-9F66-0620216F1906}|Infrastrucure\\Presistence\\Presistence.csproj|solutionrelative:infrastrucure\\presistence\\presistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
@@ -39,28 +111,12 @@
       "RelativeMoniker": "D:0:0:{FB5B25B5-2153-E7A6-9F66-0620216F1906}|Infrastrucure\\Presistence\\Presistence.csproj|solutionrelative:infrastrucure\\presistence\\data\\examdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8DB9935B-679C-C53D-3174-AF920142537E}|Core\\Domain\\Domain.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\domain\\entities\\identitymodule\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8DB9935B-679C-C53D-3174-AF920142537E}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entities\\identitymodule\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\services\\implementations\\questionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\implementations\\questionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{FB5B25B5-2153-E7A6-9F66-0620216F1906}|Infrastrucure\\Presistence\\Presistence.csproj|c:\\users\\momen\\source\\repos\\examsystem\\infrastrucure\\presistence\\data\\dataseed\\exams.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{FB5B25B5-2153-E7A6-9F66-0620216F1906}|Infrastrucure\\Presistence\\Presistence.csproj|solutionrelative:infrastrucure\\presistence\\data\\dataseed\\exams.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{FB5B25B5-2153-E7A6-9F66-0620216F1906}|Infrastrucure\\Presistence\\Presistence.csproj|c:\\users\\momen\\source\\repos\\examsystem\\infrastrucure\\presistence\\data\\dataseed\\questions.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{FB5B25B5-2153-E7A6-9F66-0620216F1906}|Infrastrucure\\Presistence\\Presistence.csproj|solutionrelative:infrastrucure\\presistence\\data\\dataseed\\questions.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\services\\implementations\\examservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\implementations\\examservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{949FA32A-4CF3-C0E1-6A94-52C6DAE00915}|ExamSystem.API\\ExamSystem.API.csproj|c:\\users\\momen\\source\\repos\\examsystem\\examsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -77,14 +133,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{FB5B25B5-2153-E7A6-9F66-0620216F1906}|Infrastrucure\\Presistence\\Presistence.csproj|c:\\users\\momen\\source\\repos\\examsystem\\infrastrucure\\presistence\\data\\dataseeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB5B25B5-2153-E7A6-9F66-0620216F1906}|Infrastrucure\\Presistence\\Presistence.csproj|solutionrelative:infrastrucure\\presistence\\data\\dataseeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\services\\implementations\\subjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\implementations\\subjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\services\\implementations\\attemptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\implementations\\attemptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|c:\\users\\momen\\source\\repos\\examsystem\\shared\\dtos\\exam\\createexamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -139,10 +187,6 @@
       "RelativeMoniker": "D:0:0:{8DB9935B-679C-C53D-3174-AF920142537E}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entities\\attemptmodule\\attempt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8DB9935B-679C-C53D-3174-AF920142537E}|Core\\Domain\\Domain.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\domain\\entities\\exammodule\\examquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8DB9935B-679C-C53D-3174-AF920142537E}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entities\\exammodule\\examquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{8DB9935B-679C-C53D-3174-AF920142537E}|Core\\Domain\\Domain.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8DB9935B-679C-C53D-3174-AF920142537E}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -163,20 +207,12 @@
       "RelativeMoniker": "D:0:0:{8DB9935B-679C-C53D-3174-AF920142537E}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entities\\questionmodule\\choice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8DB9935B-679C-C53D-3174-AF920142537E}|Core\\Domain\\Domain.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\domain\\entities\\identitymodule\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8DB9935B-679C-C53D-3174-AF920142537E}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entities\\identitymodule\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{8DB9935B-679C-C53D-3174-AF920142537E}|Core\\Domain\\Domain.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\domain\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8DB9935B-679C-C53D-3174-AF920142537E}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8DB9935B-679C-C53D-3174-AF920142537E}|Core\\Domain\\Domain.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\domain\\exceptions\\badrequestexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8DB9935B-679C-C53D-3174-AF920142537E}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\exceptions\\badrequestexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\services\\implementations\\reviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\implementations\\reviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|c:\\users\\momen\\source\\repos\\examsystem\\shared\\dtos\\auth\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -191,28 +227,8 @@
       "RelativeMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{949FA32A-4CF3-C0E1-6A94-52C6DAE00915}|ExamSystem.API\\ExamSystem.API.csproj|c:\\users\\momen\\source\\repos\\examsystem\\examsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{949FA32A-4CF3-C0E1-6A94-52C6DAE00915}|ExamSystem.API\\ExamSystem.API.csproj|solutionrelative:examsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{949FA32A-4CF3-C0E1-6A94-52C6DAE00915}|ExamSystem.API\\ExamSystem.API.csproj|c:\\users\\momen\\source\\repos\\examsystem\\examsystem.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{949FA32A-4CF3-C0E1-6A94-52C6DAE00915}|ExamSystem.API\\ExamSystem.API.csproj|solutionrelative:examsystem.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\services\\specifications\\attemptspecifications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\specifications\\attemptspecifications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|c:\\users\\momen\\source\\repos\\examsystem\\core\\services\\mappingprofiles\\examprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3FFD7964-DB5D-3B37-3153-742A55016FCC}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\mappingprofiles\\examprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3AC9AC9E-1D6F-9F37-C3EB-B190FB30F63A}|Infrastrucure\\Presentation\\Presentation.csproj|c:\\users\\momen\\source\\repos\\examsystem\\infrastrucure\\presentation\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3AC9AC9E-1D6F-9F37-C3EB-B190FB30F63A}|Infrastrucure\\Presentation\\Presentation.csproj|solutionrelative:infrastrucure\\presentation\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3AC9AC9E-1D6F-9F37-C3EB-B190FB30F63A}|Infrastrucure\\Presentation\\Presentation.csproj|c:\\users\\momen\\source\\repos\\examsystem\\infrastrucure\\presentation\\controllers\\attemptscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3AC9AC9E-1D6F-9F37-C3EB-B190FB30F63A}|Infrastrucure\\Presentation\\Presentation.csproj|solutionrelative:infrastrucure\\presentation\\controllers\\attemptscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -222,115 +238,245 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Presentation",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presentation\\Presentation.csproj",
-              "RelativeDocumentMoniker": "Infrastrucure\\Presentation\\Presentation.csproj",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presentation\\Presentation.csproj",
-              "RelativeToolTip": "Infrastrucure\\Presentation\\Presentation.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-25T20:21:10.562Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Presistence",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Presistence.csproj",
-              "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\Presistence.csproj",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Presistence.csproj",
-              "RelativeToolTip": "Infrastrucure\\Presistence\\Presistence.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-25T20:21:11.154Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ExamSystem.API",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\ExamSystem.API\\ExamSystem.API.csproj",
-              "RelativeDocumentMoniker": "ExamSystem.API\\ExamSystem.API.csproj",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\ExamSystem.API\\ExamSystem.API.csproj",
-              "RelativeToolTip": "ExamSystem.API\\ExamSystem.API.csproj",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAAwBsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-25T20:10:44.744Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Domain",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Domain.csproj",
-              "RelativeDocumentMoniker": "Core\\Domain\\Domain.csproj",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Domain.csproj",
-              "RelativeToolTip": "Core\\Domain\\Domain.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-25T20:33:14.775Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Services",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Services.csproj",
-              "RelativeDocumentMoniker": "Core\\Services\\Services.csproj",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Services.csproj",
-              "RelativeToolTip": "Core\\Services\\Services.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-25T20:09:24.382Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Services.Abstractions",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services.Abstractions\\Services.Abstractions.csproj",
-              "RelativeDocumentMoniker": "Core\\Services.Abstractions\\Services.Abstractions.csproj",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services.Abstractions\\Services.Abstractions.csproj",
-              "RelativeToolTip": "Core\\Services.Abstractions\\Services.Abstractions.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-25T20:33:04.448Z",
+              "Title": "AttemptService.cs",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\AttemptService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\Implementations\\AttemptService.cs",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\AttemptService.cs",
+              "RelativeToolTip": "Core\\Services\\Implementations\\AttemptService.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAFQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T03:05:05.884Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Shared",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Shared\\Shared.csproj",
-              "RelativeDocumentMoniker": "Shared\\Shared.csproj",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Shared\\Shared.csproj",
-              "RelativeToolTip": "Shared\\Shared.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-25T20:33:21.626Z",
+              "Title": "ScoreHelper.cs",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Helpers\\ScoreHelper.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\Helpers\\ScoreHelper.cs",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Helpers\\ScoreHelper.cs*",
+              "RelativeToolTip": "Core\\Services\\Helpers\\ScoreHelper.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T03:04:34.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AttemptConfigurations.cs",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Data\\Configurations\\AttemptConfigurations.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\Data\\Configurations\\AttemptConfigurations.cs",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Data\\Configurations\\AttemptConfigurations.cs",
+              "RelativeToolTip": "Infrastrucure\\Presistence\\Data\\Configurations\\AttemptConfigurations.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwBgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T02:09:50.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AttemptsController.cs",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presentation\\Controllers\\AttemptsController.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presentation\\Controllers\\AttemptsController.cs",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presentation\\Controllers\\AttemptsController.cs",
+              "RelativeToolTip": "Infrastrucure\\Presentation\\Controllers\\AttemptsController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T22:23:05.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AttemptAnswerConfigurations.cs",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Data\\Configurations\\AttemptAnswerConfigurations.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\Data\\Configurations\\AttemptAnswerConfigurations.cs",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Data\\Configurations\\AttemptAnswerConfigurations.cs",
+              "RelativeToolTip": "Infrastrucure\\Presistence\\Data\\Configurations\\AttemptAnswerConfigurations.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T02:09:31.62Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "20261103120000_AddRefreshTokens.cs",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Data\\Migrations\\20261103120000_AddRefreshTokens.cs",
-              "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\Data\\Migrations\\20261103120000_AddRefreshTokens.cs",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Data\\Migrations\\20261103120000_AddRefreshTokens.cs",
-              "RelativeToolTip": "Infrastrucure\\Presistence\\Data\\Migrations\\20261103120000_AddRefreshTokens.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABFAAAAAAAAAA==",
+              "Title": "ExamsController.cs",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presentation\\Controllers\\ExamsController.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presentation\\Controllers\\ExamsController.cs",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presentation\\Controllers\\ExamsController.cs",
+              "RelativeToolTip": "Infrastrucure\\Presentation\\Controllers\\ExamsController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA7wBgAAABTAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T20:03:05.337Z",
+              "WhenOpened": "2026-12-01T01:27:00.57Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
+              "Title": "QuestionService.cs",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\QuestionService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\Implementations\\QuestionService.cs",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\QuestionService.cs*",
+              "RelativeToolTip": "Core\\Services\\Implementations\\QuestionService.cs*",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAUwH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T23:55:52.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "instructors.json",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Data\\DataSeed\\instructors.json",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\Data\\DataSeed\\instructors.json",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Data\\DataSeed\\instructors.json",
+              "RelativeToolTip": "Infrastrucure\\Presistence\\Data\\DataSeed\\instructors.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-01T01:04:35.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ExamService.cs",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\ExamService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\Implementations\\ExamService.cs",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\ExamService.cs",
+              "RelativeToolTip": "Core\\Services\\Implementations\\ExamService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T11:30:28.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ExamQuestion.cs",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\ExamModule\\ExamQuestion.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Entities\\ExamModule\\ExamQuestion.cs",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\ExamModule\\ExamQuestion.cs",
+              "RelativeToolTip": "Core\\Domain\\Entities\\ExamModule\\ExamQuestion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T12:03:41.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "admin.json",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Data\\DataSeed\\admin.json",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\Data\\DataSeed\\admin.json",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Data\\DataSeed\\admin.json",
+              "RelativeToolTip": "Infrastrucure\\Presistence\\Data\\DataSeed\\admin.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-01T01:04:24.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SubjectService.cs",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\SubjectService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\Implementations\\SubjectService.cs",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\SubjectService.cs",
+              "RelativeToolTip": "Core\\Services\\Implementations\\SubjectService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T23:39:19.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\AuthService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\Implementations\\AuthService.cs",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\AuthService.cs",
+              "RelativeToolTip": "Core\\Services\\Implementations\\AuthService.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAiwJwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T11:36:02.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\ExamSystem.API\\appsettings.json",
+              "RelativeDocumentMoniker": "ExamSystem.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\ExamSystem.API\\appsettings.json",
+              "RelativeToolTip": "ExamSystem.API\\appsettings.json",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-03T11:34:30.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\ExamSystem.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ExamSystem.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\ExamSystem.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ExamSystem.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-03T11:33:51.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\IdentityModule\\AppUser.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Entities\\IdentityModule\\AppUser.cs",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\IdentityModule\\AppUser.cs",
+              "RelativeToolTip": "Core\\Domain\\Entities\\IdentityModule\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T11:42:09.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presentation\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presentation\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presentation\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Infrastrucure\\Presentation\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAADwvzkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T22:23:28.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RefreshToken.cs",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\IdentityModule\\RefreshToken.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Entities\\IdentityModule\\RefreshToken.cs",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\IdentityModule\\RefreshToken.cs",
+              "RelativeToolTip": "Core\\Domain\\Entities\\IdentityModule\\RefreshToken.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T11:55:17.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
               "Title": "ExamDbContext.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Data\\ExamDbContext.cs",
               "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\Data\\ExamDbContext.cs",
@@ -338,25 +484,107 @@
               "RelativeToolTip": "Infrastrucure\\Presistence\\Data\\ExamDbContext.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAcwBQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T20:37:58.334Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-25T20:37:58.334Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "RefreshToken.cs",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\IdentityModule\\RefreshToken.cs",
-              "RelativeDocumentMoniker": "Core\\Domain\\Entities\\IdentityModule\\RefreshToken.cs",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\IdentityModule\\RefreshToken.cs",
-              "RelativeToolTip": "Core\\Domain\\Entities\\IdentityModule\\RefreshToken.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAA0wBAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 25,
+              "Title": "20261103120000_AddRefreshTokens.cs",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Data\\Migrations\\20261103120000_AddRefreshTokens.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\Data\\Migrations\\20261103120000_AddRefreshTokens.cs",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Data\\Migrations\\20261103120000_AddRefreshTokens.cs",
+              "RelativeToolTip": "Infrastrucure\\Presistence\\Data\\Migrations\\20261103120000_AddRefreshTokens.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T11:55:17.024Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-25T20:03:05.337Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 19,
+              "Title": "Shared.csproj",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Shared\\Shared.csproj",
+              "RelativeDocumentMoniker": "Shared\\Shared.csproj",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Shared\\Shared.csproj",
+              "RelativeToolTip": "Shared\\Shared.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-25T20:33:21.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Services.Abstractions.csproj",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services.Abstractions\\Services.Abstractions.csproj",
+              "RelativeDocumentMoniker": "Core\\Services.Abstractions\\Services.Abstractions.csproj",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services.Abstractions\\Services.Abstractions.csproj",
+              "RelativeToolTip": "Core\\Services.Abstractions\\Services.Abstractions.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-25T20:33:04.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Services.csproj",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Services.csproj",
+              "RelativeDocumentMoniker": "Core\\Services\\Services.csproj",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Services.csproj",
+              "RelativeToolTip": "Core\\Services\\Services.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-25T20:09:24.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Presistence.csproj",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Presistence.csproj",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\Presistence.csproj",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Presistence.csproj",
+              "RelativeToolTip": "Infrastrucure\\Presistence\\Presistence.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-25T20:21:11.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "Core\\Domain\\Domain.csproj",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Domain.csproj",
+              "RelativeToolTip": "Core\\Domain\\Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-25T20:33:14.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ExamSystem.API.csproj",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\ExamSystem.API\\ExamSystem.API.csproj",
+              "RelativeDocumentMoniker": "ExamSystem.API\\ExamSystem.API.csproj",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\ExamSystem.API\\ExamSystem.API.csproj",
+              "RelativeToolTip": "ExamSystem.API\\ExamSystem.API.csproj",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-25T20:10:44.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Presentation.csproj",
+              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presentation\\Presentation.csproj",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presentation\\Presentation.csproj",
+              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presentation\\Presentation.csproj",
+              "RelativeToolTip": "Infrastrucure\\Presentation\\Presentation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-25T20:21:10.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
               "Title": "questions.json",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Data\\DataSeed\\questions.json",
               "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\Data\\DataSeed\\questions.json",
@@ -368,7 +596,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 32,
               "Title": "DataSeeding.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Data\\DataSeeding.cs",
               "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\Data\\DataSeeding.cs",
@@ -380,57 +608,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "AttemptService.cs",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\AttemptService.cs",
-              "RelativeDocumentMoniker": "Core\\Services\\Implementations\\AttemptService.cs",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\AttemptService.cs",
-              "RelativeToolTip": "Core\\Services\\Implementations\\AttemptService.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAADwvyYAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T00:08:31.781Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "ExamService.cs",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\ExamService.cs",
-              "RelativeDocumentMoniker": "Core\\Services\\Implementations\\ExamService.cs",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\ExamService.cs",
-              "RelativeToolTip": "Core\\Services\\Implementations\\ExamService.cs",
-              "ViewState": "AgIAAIYAAAAAAAAAAAAAAIYAAABUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T11:30:28.279Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "QuestionService.cs",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\QuestionService.cs",
-              "RelativeDocumentMoniker": "Core\\Services\\Implementations\\QuestionService.cs",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\QuestionService.cs",
-              "RelativeToolTip": "Core\\Services\\Implementations\\QuestionService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-11T23:55:52.938Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "AuthService.cs",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\AuthService.cs",
-              "RelativeDocumentMoniker": "Core\\Services\\Implementations\\AuthService.cs",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\AuthService.cs",
-              "RelativeToolTip": "Core\\Services\\Implementations\\AuthService.cs",
-              "ViewState": "AgIAADcAAAAAAAAAAAAswEQAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T11:36:02.762Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 27,
               "Title": "exams.json",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Data\\DataSeed\\exams.json",
               "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\Data\\DataSeed\\exams.json",
@@ -442,7 +620,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 31,
               "Title": "DirectoryUserDto.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Shared\\Dtos\\Auth\\DirectoryUserDto.cs",
               "RelativeDocumentMoniker": "Shared\\Dtos\\Auth\\DirectoryUserDto.cs",
@@ -454,7 +632,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 29,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\ExamSystem.API\\Program.cs",
               "RelativeDocumentMoniker": "ExamSystem.API\\Program.cs",
@@ -466,7 +644,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 30,
               "Title": "api.log",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\ExamSystem.API\\api.log",
               "RelativeDocumentMoniker": "ExamSystem.API\\api.log",
@@ -478,7 +656,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 33,
               "Title": "CreateExamDto.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Shared\\Dtos\\Exam\\CreateExamDto.cs",
               "RelativeDocumentMoniker": "Shared\\Dtos\\Exam\\CreateExamDto.cs",
@@ -490,19 +668,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "SubjectService.cs",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\SubjectService.cs",
-              "RelativeDocumentMoniker": "Core\\Services\\Implementations\\SubjectService.cs",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\SubjectService.cs",
-              "RelativeToolTip": "Core\\Services\\Implementations\\SubjectService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-11T23:39:19.228Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 34,
               "Title": "InstructorSubjectsSpecification.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Specifications\\InstructorSubjectsSpecification.cs",
               "RelativeDocumentMoniker": "Core\\Services\\Specifications\\InstructorSubjectsSpecification.cs",
@@ -514,7 +680,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 36,
               "Title": "ISpecifications.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Contracts\\ISpecifications.cs",
               "RelativeDocumentMoniker": "Core\\Domain\\Contracts\\ISpecifications.cs",
@@ -526,7 +692,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 38,
               "Title": "ServiceManager.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\ServiceManager.cs",
               "RelativeDocumentMoniker": "Core\\Services\\Implementations\\ServiceManager.cs",
@@ -538,7 +704,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 35,
               "Title": "InstructorSubject.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\IdentityModule\\InstructorSubject.cs",
               "RelativeDocumentMoniker": "Core\\Domain\\Entities\\IdentityModule\\InstructorSubject.cs",
@@ -550,7 +716,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 40,
               "Title": "GenericRepository.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\Repositories\\GenericRepository.cs",
               "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\Repositories\\GenericRepository.cs",
@@ -562,7 +728,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 42,
               "Title": "Subject.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\SubjectModule\\Subject.cs",
               "RelativeDocumentMoniker": "Core\\Domain\\Entities\\SubjectModule\\Subject.cs",
@@ -574,7 +740,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 37,
               "Title": "BaseSpecifications.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Specifications\\BaseSpecifications.cs",
               "RelativeDocumentMoniker": "Core\\Services\\Specifications\\BaseSpecifications.cs",
@@ -586,7 +752,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 43,
               "Title": "AttemptStatus.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\AttemptModule\\AttemptStatus.cs",
               "RelativeDocumentMoniker": "Core\\Domain\\Entities\\AttemptModule\\AttemptStatus.cs",
@@ -598,7 +764,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 45,
               "Title": "Attempt.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\AttemptModule\\Attempt.cs",
               "RelativeDocumentMoniker": "Core\\Domain\\Entities\\AttemptModule\\Attempt.cs",
@@ -610,7 +776,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 39,
               "Title": "SpecificationEvulator.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presistence\\SpecificationEvulator.cs",
               "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\SpecificationEvulator.cs",
@@ -622,7 +788,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 46,
               "Title": "BaseEntity.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\BaseEntity.cs",
               "RelativeDocumentMoniker": "Core\\Domain\\Entities\\BaseEntity.cs",
@@ -634,7 +800,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 41,
               "Title": "ExamSpecifications.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Specifications\\ExamSpecifications.cs",
               "RelativeDocumentMoniker": "Core\\Services\\Specifications\\ExamSpecifications.cs",
@@ -646,7 +812,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 47,
               "Title": "Exam.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\ExamModule\\Exam.cs",
               "RelativeDocumentMoniker": "Core\\Domain\\Entities\\ExamModule\\Exam.cs",
@@ -658,7 +824,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 48,
               "Title": "QuestionType.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\QuestionModule\\QuestionType.cs",
               "RelativeDocumentMoniker": "Core\\Domain\\Entities\\QuestionModule\\QuestionType.cs",
@@ -670,7 +836,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 49,
               "Title": "Question.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\QuestionModule\\Question.cs",
               "RelativeDocumentMoniker": "Core\\Domain\\Entities\\QuestionModule\\Question.cs",
@@ -682,19 +848,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "ExamQuestion.cs",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\ExamModule\\ExamQuestion.cs",
-              "RelativeDocumentMoniker": "Core\\Domain\\Entities\\ExamModule\\ExamQuestion.cs",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\ExamModule\\ExamQuestion.cs",
-              "RelativeToolTip": "Core\\Domain\\Entities\\ExamModule\\ExamQuestion.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T12:03:41.306Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 44,
               "Title": "AttemptAnswer.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\AttemptModule\\AttemptAnswer.cs",
               "RelativeDocumentMoniker": "Core\\Domain\\Entities\\AttemptModule\\AttemptAnswer.cs",
@@ -706,7 +860,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 50,
               "Title": "Choice.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\QuestionModule\\Choice.cs",
               "RelativeDocumentMoniker": "Core\\Domain\\Entities\\QuestionModule\\Choice.cs",
@@ -718,7 +872,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 51,
               "Title": "NotFoundException.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Exceptions\\NotFoundException.cs",
               "RelativeDocumentMoniker": "Core\\Domain\\Exceptions\\NotFoundException.cs",
@@ -730,31 +884,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "AppUser.cs",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\IdentityModule\\AppUser.cs",
-              "RelativeDocumentMoniker": "Core\\Domain\\Entities\\IdentityModule\\AppUser.cs",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Entities\\IdentityModule\\AppUser.cs",
-              "RelativeToolTip": "Core\\Domain\\Entities\\IdentityModule\\AppUser.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T11:42:09.643Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 43,
-              "Title": "ReviewService.cs",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\ReviewService.cs",
-              "RelativeDocumentMoniker": "Core\\Services\\Implementations\\ReviewService.cs",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Implementations\\ReviewService.cs",
-              "RelativeToolTip": "Core\\Services\\Implementations\\ReviewService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T12:39:54.571Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 52,
               "Title": "BadRequestException.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Domain\\Exceptions\\BadRequestException.cs",
               "RelativeDocumentMoniker": "Core\\Domain\\Exceptions\\BadRequestException.cs",
@@ -766,7 +896,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 53,
               "Title": "UserDto.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Shared\\Dtos\\Auth\\UserDto.cs",
               "RelativeDocumentMoniker": "Shared\\Dtos\\Auth\\UserDto.cs",
@@ -778,7 +908,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 54,
               "Title": "LoginDto.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Shared\\Dtos\\Auth\\LoginDto.cs",
               "RelativeDocumentMoniker": "Shared\\Dtos\\Auth\\LoginDto.cs",
@@ -790,7 +920,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 55,
               "Title": "RegisterDto.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Shared\\Dtos\\Auth\\RegisterDto.cs",
               "RelativeDocumentMoniker": "Shared\\Dtos\\Auth\\RegisterDto.cs",
@@ -802,43 +932,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\ExamSystem.API\\appsettings.json",
-              "RelativeDocumentMoniker": "ExamSystem.API\\appsettings.json",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\ExamSystem.API\\appsettings.json",
-              "RelativeToolTip": "ExamSystem.API\\appsettings.json",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAYwBAAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-03T11:34:30.481Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 48,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\ExamSystem.API\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "ExamSystem.API\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\ExamSystem.API\\Properties\\launchSettings.json",
-              "RelativeToolTip": "ExamSystem.API\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-03T11:33:51.887Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 49,
-              "Title": "AttemptSpecifications.cs",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Specifications\\AttemptSpecifications.cs",
-              "RelativeDocumentMoniker": "Core\\Services\\Specifications\\AttemptSpecifications.cs",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\Specifications\\AttemptSpecifications.cs",
-              "RelativeToolTip": "Core\\Services\\Specifications\\AttemptSpecifications.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T11:28:04.683Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 56,
               "Title": "ExamProfile.cs",
               "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Core\\Services\\MappingProfiles\\ExamProfile.cs",
               "RelativeDocumentMoniker": "Core\\Services\\MappingProfiles\\ExamProfile.cs",
@@ -847,30 +941,6 @@
               "ViewState": "AgIAABcAAAAAAAAAAAAiwCQAAABUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-02T22:24:19.185Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 51,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presentation\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "Infrastrucure\\Presentation\\Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presentation\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "Infrastrucure\\Presentation\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-02T22:23:28.849Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 52,
-              "Title": "AttemptsController.cs",
-              "DocumentMoniker": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presentation\\Controllers\\AttemptsController.cs",
-              "RelativeDocumentMoniker": "Infrastrucure\\Presentation\\Controllers\\AttemptsController.cs",
-              "ToolTip": "C:\\Users\\momen\\source\\repos\\ExamSystem\\Infrastrucure\\Presentation\\Controllers\\AttemptsController.cs",
-              "RelativeToolTip": "Infrastrucure\\Presentation\\Controllers\\AttemptsController.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAswCoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-02T22:23:05.626Z"
             }
           ]
         }

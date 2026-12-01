@@ -5,6 +5,7 @@ using Domain.Entities.ExamModule;
 using Domain.Entities.QuestionModule;
 using Domain.Exceptions;
 using Services.Abstractions.Contracts;
+using Services.Helpers;
 using Services.Specifications;
 using Shared.Dtos;
 
@@ -134,8 +135,9 @@ namespace Services.Implementations
                 throw new BadRequestException($"{unansweredEssays} essay answer(s) are not graded yet. Grade them before finalizing.");
 
             var finalScore = attempt.AutoScore + attempt.Answers.Sum(a => a.EssayScore ?? 0);
+            var examTotalPoints = attempt.Exam!.ExamQuestions.Sum(eq => eq.Question!.Points);
             attempt.FinalScore = finalScore;
-            attempt.Passed = finalScore >= attempt.Exam!.PassingScore;
+            attempt.Passed = ScoreHelper.IsPassing(finalScore, examTotalPoints, attempt.Exam.PassingScore);
             attempt.Status = AttemptStatus.Graded;
 
             _unitOfWork.GetRepository<Attempt, int>().Update(attempt);

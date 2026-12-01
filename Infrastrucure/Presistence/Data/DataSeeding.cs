@@ -17,6 +17,7 @@ namespace Presistence.Data
         
         private record InstructorSeed(string UserName, string Email, string DisplayName, string Password, string Role, List<int> SubjectIds);
         private record StudentSeed(string UserName, string Email, string DisplayName, string Password);
+        private record AdminSeed(string UserName, string Email, string DisplayName, string Password);
         private record ChoiceSeed(string Text, bool IsCorrect);
         private record QuestionSeed(string Text, QuestionType Type, decimal Points, int SubjectId, List<QuestionSeedChoice> Choices);
         
@@ -39,6 +40,7 @@ namespace Presistence.Data
                     await _context.Database.MigrateAsync();
                 }
                 await SeedRolesAsync();
+                await SeedAdminsAsync();
                 await SeedSubjectsAsync();
                 await SeedInstructorsAsync();
                 await SeedStudentsAsync();
@@ -53,10 +55,38 @@ namespace Presistence.Data
 
         private async Task SeedRolesAsync()
         {
-            foreach (var roleName in new[] { "Student", "Instructor" })
+            foreach (var roleName in new[] { "Student", "Instructor", "Admin" })
             {
                 if (!await _roleManager.RoleExistsAsync(roleName))
                     await _roleManager.CreateAsync(new IdentityRole(roleName));
+            }
+        }
+
+        private async Task SeedAdminsAsync()
+        {
+            var adminsData = File.OpenRead("../Infrastrucure/Presistence/Data/DataSeed/admin.json");
+            var admins = await JsonSerializer.DeserializeAsync<List<AdminSeed>>(adminsData, _jsonOptions);
+            if (admins == null) return;
+            foreach (var admin in admins)
+            {
+                var user = await _userManager.FindByEmailAsync(admin.Email);
+                if (user is null)
+                {
+                    user = new AppUser
+                    {
+                        UserName = admin.UserName,
+                        Email = admin.Email,
+                        DisplayName = admin.DisplayName
+                    };
+                    var result = await _userManager.CreateAsync(user, admin.Password);
+                    if (!result.Succeeded)
+                    {
+                        Console.WriteLine($"Could not seed admin {admin.Email}: {string.Join(" | ", result.Errors.Select(e => e.Description))}");
+                        continue;
+                    }
+                }
+                if (!await _userManager.IsInRoleAsync(user, "Admin"))
+                    await _userManager.AddToRoleAsync(user, "Admin");
             }
         }
 

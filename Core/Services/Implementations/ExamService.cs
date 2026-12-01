@@ -23,6 +23,21 @@ namespace Services.Implementations
         private int MaxAttempts =>
             int.TryParse(_configuration["ExamSettings:MaxAttempts"], out var v) && v > 0 ? v : 3;
 
+        // PassingScore is a percentage of the exam's total points (see ScoreHelper).
+        private decimal ResolvePassingScore(decimal? requested)
+        {
+            var score = requested ?? DefaultPassingScore;
+            if (score <= 0 || score > 100)
+                throw new BadRequestException("Passing score is a percentage and must be between 1 and 100.");
+            return score;
+        }
+
+        private static void ValidateDuration(int durationMinutes)
+        {
+            if (durationMinutes <= 0)
+                throw new BadRequestException("Duration must be a positive number of minutes.");
+        }
+
         private async Task<List<int>> GetInstructorSubjectsIdsAsync(string instructorId)
         {
             var relations = await _unitOfWork.GetRepository<InstructorSubject, int>()
@@ -39,6 +54,8 @@ namespace Services.Implementations
         {   
             if (dto.QuestionIds.Count == 0 && dto.Essays.Count == 0)
                 throw new BadRequestException("An exam needs at least one question: pick MCQ/TrueFalse ids from the bank and/or write essay questions in 'essays'.");
+            ValidateDuration(dto.DurationMinutes);
+            var passingScore = ResolvePassingScore(dto.PassingScore);
             var subjectIds = await GetInstructorSubjectsIdsAsync(instructorId);
             var subject = await _unitOfWork.GetRepository<Domain.Entities.SubjectModule.Subject, int>().GetByIdAsync(dto.SubjectId)
                 ?? throw new NotFoundException($"Subject with id {dto.SubjectId} not found.");
@@ -61,8 +78,6 @@ namespace Services.Implementations
             var bankEssays = questions.Where(q => q.Type == QuestionType.Essay).Select(q => q.Id).ToList();
             if (bankEssays.Count > 0)
                 throw new BadRequestException($"Question(s) {string.Join(", ", bankEssays)} are essays: essays are not chosen from the bank, the instructor writes them himself inside the exam (send them in 'essays').");
-            int.TryParse(_configuration["ExamSettings:MaxAttempts"], out var maxAttempts);
-            if (maxAttempts <= 0) maxAttempts = 3;
             var exam = new Exam
             {
                 Title = dto.Title,
@@ -70,8 +85,8 @@ namespace Services.Implementations
                 InstructorId = instructorId,
                 InstructorName = instructorName,
                 DurationMinutes = dto.DurationMinutes,
-                PassingScore = dto.PassingScore ?? decimal.Parse(_configuration["ExamSettings:DefaultPassingScore"] ?? "60"),
-                MaxAttempts = maxAttempts,
+                PassingScore = passingScore,
+                MaxAttempts = MaxAttempts,
                 IsPublished = false
             };
             var examQuestions = new List<ExamQuestion>();
@@ -134,15 +149,13 @@ namespace Services.Implementations
         }
         public async Task<ExamDto> PublishExamAsync(int examId, string instructorId)
         {
-            var exam = await _unitOfWork.GetRepository<Exam, int>().GetByIdAsync(examId)
+            var exam = await _unitOfWork.GetRepository<Exam, int>().GetByIdAsync(new ExamFullSpecification(examId))
                 ?? throw new NotFoundException($"Exam with id {examId} not found.");
 
             if (exam.InstructorId != instructorId)
                 throw new BadRequestException("You can only publish your own exams.");
 
-            var questions = await _unitOfWork.GetRepository<ExamQuestion, int>()
-                .GetAllAsync(AsNoTracking: true);
-            if (!questions.Any(eq => eq.ExamId == examId))
+            if (exam.ExamQuestions.Count == 0)
                 throw new BadRequestException("Add at least one question to the exam before publishing it.");
             exam.IsPublished = true;
             _unitOfWork.GetRepository<Exam, int>().Update(exam);
@@ -157,12 +170,14 @@ namespace Services.Implementations
         }
         public async Task<ExamDto> UpdateExamAsync(int examId, string instructorId, CreateExamDto dto, bool isAdmin = false)
         {
-            var exam = await _unitOfWork.GetRepository<Exam, int>().GetByIdAsync(examId)
+            var exam = await _unitOfWork.GetRepository<Exam, int>().GetByIdAsync(new ExamFullSpecification(examId))
                 ?? throw new NotFoundException($"Exam with id {examId} not found.");
             if (!isAdmin && exam.InstructorId != instructorId)
                 throw new BadRequestException("You can only update your own exams.");
             if (exam.IsPublished)
                 throw new BadRequestException("Cannot update a published exam.");
+            ValidateDuration(dto.DurationMinutes);
+            var passingScore = ResolvePassingScore(dto.PassingScore);
             var subjectIds = await GetInstructorSubjectsIdsAsync(instructorId);
             var subject = await _unitOfWork.GetRepository<Domain.Entities.SubjectModule.Subject, int>().GetByIdAsync(dto.SubjectId)
                 ?? throw new NotFoundException($"Subject with id {dto.SubjectId} not found.");
@@ -170,8 +185,9 @@ namespace Services.Implementations
                 throw new BadRequestException($"You are not an instructor in subject '{subject.Name}'.");
             exam.Title = dto.Title;
             exam.SubjectId = dto.SubjectId;
+            exam.Subject = subject;
             exam.DurationMinutes = dto.DurationMinutes;
-            exam.PassingScore = dto.PassingScore ?? decimal.Parse(_configuration["ExamSettings:DefaultPassingScore"] ?? "60");
+            exam.PassingScore = passingScore;
             _unitOfWork.GetRepository<Exam, int>().Update(exam);
             await _unitOfWork.SaveChangesAsync();
             return _mapper.Map<ExamDto>(exam);

@@ -7,6 +7,7 @@ using Domain.Entities.SubjectModule;
 using Domain.Exceptions;
 using Microsoft.Extensions.Configuration;
 using Services.Abstractions.Contracts;
+using Services.Helpers;
 using Services.Specifications;
 using Shared.Dtos;
 using System.Linq.Expressions;
@@ -151,9 +152,17 @@ namespace Services.Implementations
                 await _unitOfWork.SaveChangesAsync();
                 throw new BadRequestException("The attempt time has expired. Submitted answers are not accepted.");
             }
+            var duplicateIds = dto.Answers
+                .GroupBy(a => a.QuestionId)
+                .Where(g => g.Count() > 1)
+                .Select(g => g.Key)
+                .ToList();
+            if (duplicateIds.Count > 0)
+                throw new BadRequestException($"Each question can be answered only once. Duplicated question(s): {string.Join(", ", duplicateIds)}");
             var questionsById = exam.ExamQuestions.Select(eq => eq.Question!).ToDictionary(q => q.Id);
-            int objectiveCount = 0, essayCount = 0;
-            decimal autoScore = 0, totalObjectivePoints = 0;
+            var objectiveQuestions = questionsById.Values.Where(q => q.Type != QuestionType.Essay).ToList();
+            int objectiveCount = objectiveQuestions.Count, essayCount = 0;
+            decimal autoScore = 0, totalObjectivePoints = objectiveQuestions.Sum(q => q.Points);
             var answersRepo = _unitOfWork.GetRepository<AttemptAnswer, int>();
             foreach (var input in dto.Answers)
             {
@@ -174,11 +183,6 @@ namespace Services.Implementations
                 }
                 else
                 {
-                    if (question.Type == QuestionType.MCQ || question.Type == QuestionType.TrueFalse)
-                    {
-                        totalObjectivePoints += points;
-                        objectiveCount++;
-                    }
                     if (input.ChoiceId is null)
                         throw new BadRequestException($"Question {input.QuestionId} needs a selected choice.");
                     var choice = question.Choices.FirstOrDefault(c => c.Id == input.ChoiceId)
@@ -216,13 +220,14 @@ namespace Services.Implementations
                     Message = message
                 };
             }
+            var examTotalPoints = exam.ExamQuestions.Sum(eq => eq.Question!.Points);
+            var percentage = ScoreHelper.ToPercentage(autoScore, examTotalPoints);
             attempt.Status = AttemptStatus.Graded;
             attempt.SubmittedAt = DateTime.UtcNow;
             attempt.AutoScore = autoScore;
             attempt.FinalScore = autoScore;
-            attempt.Passed = autoScore >= exam.PassingScore;
+            attempt.Passed = ScoreHelper.IsPassing(autoScore, examTotalPoints, exam.PassingScore);
             await _unitOfWork.SaveChangesAsync();
-            var examTotalPoints = exam.ExamQuestions.Sum(eq => eq.Question!.Points);
             return new SubmitResultDto
             {
                 AttemptId = attempt.Id,
@@ -232,8 +237,8 @@ namespace Services.Implementations
                 TotalObjectivePoints = examTotalPoints,
                 SubmittedAt = attempt.SubmittedAt!.Value,
                 Message = attempt.Passed == true
-                    ? $"Graded instantly: {autoScore}/{examTotalPoints} — you passed this exam. "
-                    : $"Graded instantly: {autoScore}/{examTotalPoints} — you did not reach the passing score ({exam.PassingScore}).",
+                    ? $"Graded instantly: {autoScore}/{examTotalPoints} ({percentage}%) — you passed this exam."
+                    : $"Graded instantly: {autoScore}/{examTotalPoints} ({percentage}%) — you did not reach the passing score ({exam.PassingScore}%).",
                 FinalScore = autoScore,
                 Passed = attempt.Passed
             };

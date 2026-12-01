@@ -24,6 +24,7 @@ namespace Services.Specifications
         public AttemptFullSpecification(int attemptId) : base(a => a.Id == attemptId)
         {
             AddIncludes("Exam");
+            AddIncludes("Exam.ExamQuestions.Question");
             AddIncludes("Answers");
             AddIncludes("Answers.Question.Choices");
             AddIncludes("Answers.Choice");
